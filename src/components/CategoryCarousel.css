@@ -1,0 +1,31 @@
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+  gap: 1rem;
+}
+
+.carousel-item {
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.carousel-item img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.carousel-item:hover img {
+  transform: scale(1.1);
+}
+
+.carousel-item span {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,10 @@
+.search-bar {
+  width: 100%;
+  max-width: 300px;
+  margin: 1rem auto;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  display: block;
+}
