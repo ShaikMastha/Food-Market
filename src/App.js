@@ -93,7 +93,7 @@ import "./App.css";
 export default function App() {
   const navigate = useNavigate();
   const location = useLocation();
-  const [lastItem, setLastItem] = useState(null);
+  const [lastItem] = useState(null);
   const [user, setUser] = useState(loadSession());
   const [cart, setCart] = useState(() => {
     const saved = localStorage.getItem("Food-cart");
